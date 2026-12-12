@@ -35,6 +35,7 @@ Use web fetch to read:
 
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
 Update `site/content/github-info.md` with concise, practical GitHub news that
 helps developers learn GitHub faster. Keep summaries short, mention the source
