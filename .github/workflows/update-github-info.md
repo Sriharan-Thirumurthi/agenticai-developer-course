@@ -13,6 +13,7 @@ engine:
   copilot-sdk: true
 network:
   allowed:
+    - awesome-copilot.github.com
     - github.blog
     - github.com
 tools:
