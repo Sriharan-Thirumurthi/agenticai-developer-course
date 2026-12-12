@@ -9,6 +9,7 @@ permissions:
   contents: read
 strict: true
 model-routing: false
+model: gpt-5.6-luna
 engine:
   id: copilot
   copilot-sdk: true
